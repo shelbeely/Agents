@@ -1,0 +1,33 @@
+{
+  "name": "@shelbeely/agents",
+  "version": "0.1.0",
+  "description": "Install portable AI agent packages from GitHub repositories",
+  "type": "module",
+  "bin": {
+    "agents": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node --format esm && chmod +x dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "prepublishOnly": "bun run build"
+  },
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "keywords": [
+    "agents",
+    "ai",
+    "cli",
+    "copilot",
+    "claude",
+    "codex"
+  ],
+  "author": "shelbeely",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
